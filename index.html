@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KodNest Premium Build System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Top Navigation Bar -->
+        <nav class="top-nav">
+            <div class="container nav-container">
+                <a href="#/" class="brand-logo" data-link>Job Notification Tracker</a>
+
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <span class="hamburger-icon"></span>
+                </button>
+
+                <div class="nav-links">
+                    <a href="#/dashboard" class="nav-link" data-link>Dashboard</a>
+                    <a href="#/saved" class="nav-link" data-link>Saved</a>
+                    <a href="#/digest" class="nav-link" data-link>Digest</a>
+                    <a href="#/settings" class="nav-link" data-link>Settings</a>
+                    <a href="#/proof" class="nav-link" data-link>Proof</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content Area (Router Outlet) -->
+        <main id="app-content" class="main-content">
+            <!-- Content will be injected here by script.js -->
+        </main>
+    </div>
+
+    <script src="jobs.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
